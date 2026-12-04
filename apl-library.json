@@ -1,0 +1,20 @@
+{
+  "name": "clandestined",
+  "package": "clandestined",
+  "version": "1.0.0",
+  "title": "مكتبة clandestined — مكتبة clandestined للغة APL للغة APL",
+  "description": "مكتبة clandestined للغة APL. كلمات عربية للغة APL تلف حزمة clandestined.",
+  "entry": "clandestined_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "clandestined"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "clandestined"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-clandestined"
+}
